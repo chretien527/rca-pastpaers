@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pastpaers/static/css/main.e6c13ad2.css",
+    "main.js": "/pastpaers/static/js/main.5be3d494.js",
+    "static/js/453.77dbc9f3.chunk.js": "/pastpaers/static/js/453.77dbc9f3.chunk.js",
+    "index.html": "/pastpaers/index.html",
+    "main.e6c13ad2.css.map": "/pastpaers/static/css/main.e6c13ad2.css.map",
+    "main.5be3d494.js.map": "/pastpaers/static/js/main.5be3d494.js.map",
+    "453.77dbc9f3.chunk.js.map": "/pastpaers/static/js/453.77dbc9f3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.5be3d494.js"
+  ]
+}
